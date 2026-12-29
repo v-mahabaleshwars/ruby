@@ -7,7 +7,7 @@ permissions:
 
 env:
   # true: api.adoptopenjdk.net answers with a local 502. false: use the real API.
-  SIMULATE_502: true
+  SIMULATE_502: false
   # On forks, the launchable action skips Java unless this is set. Any value works.
   LAUNCHABLE_TOKEN: unused
 
